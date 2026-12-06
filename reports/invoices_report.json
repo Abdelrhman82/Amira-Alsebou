@@ -1,0 +1,1126 @@
+{
+  "table": "invoices",
+  "rows_before": 409,
+  "columns": {
+    "id": {
+      "profile": {
+        "column": "id",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 409,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "260",
+          "46",
+          "257",
+          "2",
+          "22",
+          "8",
+          "45",
+          "19",
+          "12",
+          "98",
+          "13",
+          "23",
+          "14",
+          "26",
+          "39"
+        ],
+        "random_values": [
+          "218",
+          "369",
+          "387",
+          "317",
+          "88",
+          "366",
+          "404",
+          "358",
+          "113",
+          "243",
+          "367",
+          "415",
+          "105",
+          "304",
+          "14"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "number": {
+      "profile": {
+        "column": "number",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 409,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "INV-20261106-00260",
+          "INV-20261012-00046",
+          "INV-20261105-00257",
+          "INV-20261009-00002",
+          "INV-20261010-00022",
+          "INV-20261009-00008",
+          "INV-20261012-00045",
+          "INV-20261010-00019",
+          "INV-20261009-00012",
+          "INV-20261016-00098",
+          "INV-20261009-00013",
+          "INV-20261010-00023",
+          "INV-20261009-00014",
+          "INV-20261011-00026",
+          "INV-20261012-00039"
+        ],
+        "random_values": [
+          "INV-20261031-00218",
+          "INV-20261116-00369",
+          "INV-20261118-00387",
+          "INV-20261109-00317",
+          "INV-20261016-00088",
+          "INV-20261116-00366",
+          "INV-20261120-00404",
+          "INV-20261114-00358",
+          "INV-20261017-00113",
+          "INV-20261103-00243",
+          "INV-20261116-00367",
+          "INV-20261121-00415",
+          "INV-20261017-00105",
+          "INV-20261109-00304",
+          "INV-20261009-00014"
+        ]
+      },
+      "issues": [
+        "number values are stored as text"
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "customer_id": {
+      "profile": {
+        "column": "customer_id",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 335,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "284",
+          "220",
+          "232",
+          "7",
+          "191",
+          "246",
+          "245",
+          "240",
+          "40",
+          "2",
+          "17",
+          "34",
+          "5",
+          "26",
+          "42"
+        ],
+        "random_values": [
+          "160",
+          "129",
+          "30",
+          "289",
+          "291",
+          "180",
+          "163",
+          "101",
+          "125",
+          "241",
+          "50",
+          "107",
+          "35",
+          "94",
+          "108"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "created_by_id": {
+      "profile": {
+        "column": "created_by_id",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "3"
+        ],
+        "random_values": [
+          "3"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "branch_id": {
+      "profile": {
+        "column": "branch_id",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "1"
+        ],
+        "random_values": [
+          "1"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "sales_person_id": {
+      "profile": {
+        "column": "sales_person_id",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 5,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "2",
+          "3",
+          "4",
+          "1",
+          "6"
+        ],
+        "random_values": [
+          "3",
+          "2",
+          "1",
+          "4",
+          "6"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "supplier_id": {
+      "profile": {
+        "column": "supplier_id",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "is_supplier_importer": {
+      "profile": {
+        "column": "is_supplier_importer",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "False"
+        ],
+        "random_values": [
+          "False"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "party_type": {
+      "profile": {
+        "column": "party_type",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "status": {
+      "profile": {
+        "column": "status",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 3,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "NEW",
+          "CANCELLED",
+          "DELIVERED"
+        ],
+        "random_values": [
+          "DELIVERED",
+          "CANCELLED",
+          "NEW"
+        ]
+      },
+      "issues": [
+        "top_values are not distinct"
+      ],
+      "log": [
+        {
+          "action": "unify_names",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "is_draft": {
+      "profile": {
+        "column": "is_draft",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "False"
+        ],
+        "random_values": [
+          "False"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "subtotal": {
+      "profile": {
+        "column": "subtotal",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 270,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "150.0",
+          "450.0",
+          "500.0",
+          "100.0",
+          "3000.0",
+          "1500.0",
+          "750.0",
+          "200.0",
+          "1650.0",
+          "360.0",
+          "400.0",
+          "1800.0",
+          "650.0",
+          "250.0",
+          "850.0"
+        ],
+        "random_values": [
+          "800.0",
+          "300.0",
+          "1869.0",
+          "1600.0",
+          "8150.0",
+          "2280.0",
+          "1060.0",
+          "355.0",
+          "4730.0",
+          "1800.0",
+          "7898.0",
+          "1130.0",
+          "6205.0",
+          "1225.0",
+          "5500.0"
+        ]
+      },
+      "issues": [
+        "The column 'subtotal' has some very high values like 8150.0 and 6205.0 which might be errors or outliers. These values should be investigated and potentially corrected or removed if they are incorrect."
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "discount_type": {
+      "profile": {
+        "column": "discount_type",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "fixed"
+        ],
+        "random_values": [
+          "fixed"
+        ]
+      },
+      "issues": [
+        "The column 'discount_type' has a high percentage of missing values (100%) and only one unique value ('fixed'). This suggests that the column might not be necessary or could be removed as it does not provide any useful information."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "discount_value": {
+      "profile": {
+        "column": "discount_value",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 33,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0",
+          "25.0",
+          "150.0",
+          "10.0",
+          "20.0",
+          "5.0",
+          "40.0",
+          "15.0",
+          "50.0",
+          "90.0",
+          "100.0",
+          "175.0",
+          "930.0",
+          "65.0",
+          "45.0"
+        ],
+        "random_values": [
+          "930.0",
+          "100.0",
+          "45.0",
+          "35.0",
+          "175.0",
+          "75.0",
+          "260.0",
+          "180.0",
+          "37.0",
+          "205.0",
+          "4.0",
+          "65.0",
+          "90.0",
+          "26.0",
+          "220.0"
+        ]
+      },
+      "issues": [
+        "The column 'discount_value' has a high number of unique values (33) which is unusual for a numeric column. This could indicate that the values might be incorrectly formatted or stored as text rather than numbers."
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "discount_amount": {
+      "profile": {
+        "column": "discount_amount",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 33,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0",
+          "25.0",
+          "150.0",
+          "10.0",
+          "20.0",
+          "5.0",
+          "40.0",
+          "15.0",
+          "50.0",
+          "90.0",
+          "100.0",
+          "175.0",
+          "930.0",
+          "65.0",
+          "45.0"
+        ],
+        "random_values": [
+          "930.0",
+          "100.0",
+          "45.0",
+          "35.0",
+          "175.0",
+          "75.0",
+          "260.0",
+          "180.0",
+          "37.0",
+          "205.0",
+          "4.0",
+          "65.0",
+          "90.0",
+          "26.0",
+          "220.0"
+        ]
+      },
+      "issues": [
+        "The column 'discount_amount' has no apparent issues based on the provided profile. All values are numeric and there are no missing values or outliers that require specific actions."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "discount_reason": {
+      "profile": {
+        "column": "discount_reason",
+        "rows": 409,
+        "missing_pct": 81.91,
+        "unique": 13,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "بعلم الادارة",
+          "بعلم التوني",
+          "بعلم توني",
+          "خصم مسجل قبل تحديث النظام",
+          "خصم",
+          "خصم بعلم الادارة",
+          "بعلم ادارة",
+          "خصم بعلم مصطفي",
+          "خصم بعلم توني",
+          "بعلم",
+          "بعلم مصطفي",
+          "بعلم ساميه",
+          "خصم 15 وكبات متعملتش"
+        ],
+        "random_values": [
+          "خصم بعلم الادارة",
+          "بعلم ساميه",
+          "خصم بعلم مصطفي",
+          "بعلم ادارة",
+          "خصم مسجل قبل تحديث النظام",
+          "بعلم مصطفي",
+          "بعلم التوني",
+          "بعلم",
+          "خصم",
+          "بعلم الادارة",
+          "بعلم توني",
+          "خصم بعلم توني",
+          "خصم 15 وكبات متعملتش"
+        ]
+      },
+      "issues": [
+        "category column with missing values that should be filled"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "shipping_required": {
+      "profile": {
+        "column": "shipping_required",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "False"
+        ],
+        "random_values": [
+          "False"
+        ]
+      },
+      "issues": [
+        "missing_values"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "shipping_price": {
+      "profile": {
+        "column": "shipping_price",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 1,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0"
+        ],
+        "random_values": [
+          "0.0"
+        ]
+      },
+      "issues": [
+        "The column 'selling_price' has no variability and all values are the same (0.0). This could indicate a data entry error or a column that should be removed."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "shipping_address": {
+      "profile": {
+        "column": "shipping_address",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "shipping_receiver_name": {
+      "profile": {
+        "column": "shipping_receiver_name",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "shipping_receiver_phone": {
+      "profile": {
+        "column": "shipping_receiver_phone",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "shipping_notes": {
+      "profile": {
+        "column": "shipping_notes",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "shipping_status": {
+      "profile": {
+        "column": "shipping_status",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "total": {
+      "profile": {
+        "column": "total",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 243,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "150.0",
+          "500.0",
+          "450.0",
+          "200.0",
+          "100.0",
+          "3000.0",
+          "2400.0",
+          "1500.0",
+          "750.0",
+          "600.0",
+          "1650.0",
+          "400.0",
+          "2100.0",
+          "2000.0",
+          "300.0"
+        ],
+        "random_values": [
+          "120.0",
+          "4435.0",
+          "250.0",
+          "690.0",
+          "2465.0",
+          "2345.0",
+          "5000.0",
+          "2585.0",
+          "2350.0",
+          "320.0",
+          "1475.0",
+          "5010.0",
+          "6990.0",
+          "6950.0",
+          "3740.0"
+        ]
+      },
+      "issues": [
+        "The column 'total' has no apparent issues based on the provided profile and rules."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "paid_amount": {
+      "profile": {
+        "column": "paid_amount",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 222,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0",
+          "500.0",
+          "600.0",
+          "150.0",
+          "1000.0",
+          "2000.0",
+          "1500.0",
+          "450.0",
+          "750.0",
+          "200.0",
+          "100.0",
+          "3000.0",
+          "400.0",
+          "300.0",
+          "2400.0"
+        ],
+        "random_values": [
+          "140.0",
+          "7898.0",
+          "2280.0",
+          "890.0",
+          "1100.0",
+          "4435.0",
+          "190.0",
+          "2345.0",
+          "850.0",
+          "5450.0",
+          "1780.0",
+          "390.0",
+          "4965.0",
+          "3450.0",
+          "1200.0"
+        ]
+      },
+      "issues": [
+        "The column 'paid_amount' has no issues as all values are valid numbers and there are no missing values."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "remaining_amount": {
+      "profile": {
+        "column": "remaining_amount",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 50,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0",
+          "2000.0",
+          "1000.0",
+          "1500.0",
+          "9000.0",
+          "10000.0",
+          "500.0",
+          "6000.0",
+          "5000.0",
+          "880.0",
+          "4965.0",
+          "15000.0",
+          "860.0",
+          "60.0",
+          "3500.0"
+        ],
+        "random_values": [
+          "650.0",
+          "1140.0",
+          "3500.0",
+          "750.0",
+          "4965.0",
+          "3250.0",
+          "6500.0",
+          "2410.0",
+          "1100.0",
+          "9000.0",
+          "2360.0",
+          "940.0",
+          "1180.0",
+          "1956.0",
+          "175.0"
+        ]
+      },
+      "issues": [
+        "The column 'remaining_amount' has a high number of unique values (50) which is unusual for a numeric column. This could indicate that the column might contain outliers or a wide range of values rather than a continuous numeric range."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "payment_status": {
+      "profile": {
+        "column": "payment_status",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 3,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "PAID",
+          "PARTIAL",
+          "UNPAID"
+        ],
+        "random_values": [
+          "UNPAID",
+          "PARTIAL",
+          "PAID"
+        ]
+      },
+      "issues": [
+        "The column 'payment_status' has a small number of unique values (3) which might indicate a categorical column with too few distinct categories. However, the values are in the correct order (UNPAID, PARTIAL, PAID), so no immediate action is needed for this column. Negative values are not present, so no 'abs_value' action is needed either."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "due_date": {
+      "profile": {
+        "column": "due_date",
+        "rows": 409,
+        "missing_pct": 99.76,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-11-12"
+        ],
+        "random_values": [
+          "2026-11-12"
+        ]
+      },
+      "issues": [
+        "missing values in due_date column"
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "payment_notes": {
+      "profile": {
+        "column": "payment_notes",
+        "rows": 409,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "notes": {
+      "profile": {
+        "column": "notes",
+        "rows": 409,
+        "missing_pct": 98.53,
+        "unique": 6,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "الاستلام يوم الخميس 29-10",
+          "شنط الفاكيوم بدون تغليف كل حاجه لوحده مش متجمع",
+          "حين الاتصال",
+          "زود طارة كيرلس انا جيت نورت البيت",
+          "الاستلام يوم 22/11/2026",
+          "16 شنطة اسكوتش دهبي بصمة بالفراشات اكلريك"
+        ],
+        "random_values": [
+          "16 شنطة اسكوتش دهبي بصمة بالفراشات اكلريك",
+          "حين الاتصال",
+          "شنط الفاكيوم بدون تغليف كل حاجه لوحده مش متجمع",
+          "زود طارة كيرلس انا جيت نورت البيت",
+          "الاستلام يوم الخميس 29-10",
+          "الاستلام يوم 22/11/2026"
+        ]
+      },
+      "issues": [
+        "missing values in the 'notes' column"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "cancel_reason": {
+      "profile": {
+        "column": "cancel_reason",
+        "rows": 409,
+        "missing_pct": 96.82,
+        "unique": 4,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "بعلم حسام",
+          "بعلم توني",
+          "بعلم التوني",
+          "بعلم مصطفي"
+        ],
+        "random_values": [
+          "بعلم التوني",
+          "بعلم مصطفي",
+          "بعلم توني",
+          "بعلم حسام"
+        ]
+      },
+      "issues": [
+        "missing values in cancel_reason column"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "cancelled_by_id": {
+      "profile": {
+        "column": "cancelled_by_id",
+        "rows": 409,
+        "missing_pct": 96.82,
+        "unique": 2,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "3.0",
+          "1.0"
+        ],
+        "random_values": [
+          "1.0",
+          "3.0"
+        ]
+      },
+      "issues": [
+        "cancelled_by_id column has 96.82% of missing values and is all numeric. This column should be filled with the mode or median value to handle the missing data."
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "cancelled_at": {
+      "profile": {
+        "column": "cancelled_at",
+        "rows": 409,
+        "missing_pct": 96.82,
+        "unique": 13,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-10-16 18:44:07.351293+00:00",
+          "2026-10-09 16:46:44.183426+00:00",
+          "2026-10-10 18:09:41.471813+00:00",
+          "2026-10-11 11:40:42.663859+00:00",
+          "2026-10-11 12:49:45.736598+00:00",
+          "2026-10-26 11:04:40.117025+00:00",
+          "2026-10-09 11:40:38.200815+00:00",
+          "2026-10-14 13:21:23.982334+00:00",
+          "2026-10-14 18:32:27.182418+00:00",
+          "2026-10-15 16:27:14.555484+00:00",
+          "2026-10-23 11:29:17.113085+00:00",
+          "2026-11-07 18:00:12.073894+00:00",
+          "2026-11-20 19:03:57.644199+00:00"
+        ],
+        "random_values": [
+          "2026-10-09 11:40:38.200815+00:00",
+          "2026-11-07 18:00:12.073894+00:00",
+          "2026-10-11 12:49:45.736598+00:00",
+          "2026-10-23 11:29:17.113085+00:00",
+          "2026-10-10 18:09:41.471813+00:00",
+          "2026-10-14 18:32:27.182418+00:00",
+          "2026-10-09 16:46:44.183426+00:00",
+          "2026-10-14 13:21:23.982334+00:00",
+          "2026-10-15 16:27:14.555484+00:00",
+          "2026-10-11 11:40:42.663859+00:00",
+          "2026-10-16 18:44:07.351293+00:00",
+          "2026-10-26 11:04:40.117025+00:00",
+          "2026-11-20 19:03:57.644199+00:00"
+        ]
+      },
+      "issues": [
+        "Missing values in the 'cancelled_at' column make up 96.82% of the rows, which is a significant issue. The column contains 13 unique values, but only a few of them are actual dates. The majority of the values are random and do not represent valid dates or times, indicating that the column might be incorrectly storing dates as text or might be missing actual date values. Additionally, the column contains duplicate values, which could be a result of incorrect data entry or data migration issues. The presence of negative values is also a concern, as negative dates or times are not valid in this context. The IDs, phone numbers, and codes should not be converted, filled or unified, and the names, emails, and addresses should not be unified either. The IDs, phone numbers, and codes are likely to be identifiers and should be left as they are. The names, emails, and addresses are free-text and should not be unified or filled with the median or mode values as they are not numeric data. The IDs, phone numbers, and codes are also not suitable for conversion to numeric or datetime types as they are not numbers or dates/times. Therefore, the only viable action is to fill the missing values with the median of the valid dates to make the data more consistent and usable."
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "version": {
+      "profile": {
+        "column": "version",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 4,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "random_values": [
+          "3",
+          "4",
+          "2",
+          "1"
+        ]
+      },
+      "issues": [
+        "to_numeric"
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "created_at": {
+      "profile": {
+        "column": "created_at",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 409,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-11-06 16:02:20.507622+00:00",
+          "2026-10-12 17:01:55.098820+00:00",
+          "2026-11-05 19:23:06.744866+00:00",
+          "2026-10-09 12:30:44.580864+00:00",
+          "2026-10-10 18:09:01.057466+00:00",
+          "2026-10-09 15:54:17.492133+00:00",
+          "2026-10-12 16:55:09.248668+00:00",
+          "2026-10-10 14:39:27.637499+00:00",
+          "2026-10-09 17:53:51.960326+00:00",
+          "2026-10-16 18:54:53.710758+00:00",
+          "2026-10-09 18:02:58.436243+00:00",
+          "2026-10-10 18:19:43.387178+00:00",
+          "2026-10-09 19:08:04.467000+00:00",
+          "2026-10-11 11:10:07.966607+00:00",
+          "2026-10-12 15:38:11.190287+00:00"
+        ],
+        "random_values": [
+          "2026-10-31 17:44:18.170300+00:00",
+          "2026-11-16 15:50:59.011094+00:00",
+          "2026-11-18 14:40:59.932895+00:00",
+          "2026-11-09 17:13:41.421014+00:00",
+          "2026-10-16 15:53:35.972353+00:00",
+          "2026-11-16 11:27:53.649155+00:00",
+          "2026-11-20 11:02:50.944213+00:00",
+          "2026-11-14 17:28:56.002954+00:00",
+          "2026-10-17 18:40:43.944950+00:00",
+          "2026-11-03 18:48:10.313386+00:00",
+          "2026-11-16 12:55:56.261824+00:00",
+          "2026-11-21 15:04:36.182994+00:00",
+          "2026-10-17 13:04:35.126612+00:00",
+          "2026-11-09 11:37:26.662794+00:00",
+          "2026-10-09 19:08:04.467000+00:00"
+        ]
+      },
+      "issues": [
+        "The column 'created_at' contains random values that are not in the expected date or datetime format. These values should be cleaned or removed to ensure the column contains valid dates or datetimes."
+      ],
+      "log": [
+        {
+          "action": "to_datetime",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "updated_at": {
+      "profile": {
+        "column": "updated_at",
+        "rows": 409,
+        "missing_pct": 0.0,
+        "unique": 409,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-11-11 16:32:40.129729+00:00",
+          "2026-10-12 17:01:55.105675+00:00",
+          "2026-11-05 19:23:06.757938+00:00",
+          "2026-10-16 18:56:55.411085+00:00",
+          "2026-10-16 09:19:27.694300+00:00",
+          "2026-10-24 11:01:33.617974+00:00",
+          "2026-10-16 10:47:56.256058+00:00",
+          "2026-10-24 11:03:25.377663+00:00",
+          "2026-10-16 10:49:56.737120+00:00",
+          "2026-10-30 13:49:11.206652+00:00",
+          "2026-10-09 18:02:58.449395+00:00",
+          "2026-10-16 10:50:56.498978+00:00",
+          "2026-10-09 19:08:04.479715+00:00",
+          "2026-10-16 18:01:26.255916+00:00",
+          "2026-10-16 18:44:07.353397+00:00"
+        ],
+        "random_values": [
+          "2026-10-31 17:44:18.185166+00:00",
+          "2026-11-17 14:01:00.760675+00:00",
+          "2026-11-18 14:40:59.939891+00:00",
+          "2026-11-09 17:13:41.432075+00:00",
+          "2026-10-17 15:52:22.475422+00:00",
+          "2026-11-16 11:27:53.656021+00:00",
+          "2026-11-20 11:02:50.962132+00:00",
+          "2026-11-19 13:40:51.075241+00:00",
+          "2026-10-26 12:05:30.567218+00:00",
+          "2026-11-06 11:38:05.438407+00:00",
+          "2026-11-19 18:23:06.893487+00:00",
+          "2026-11-21 15:04:36.194005+00:00",
+          "2026-10-17 13:04:35.134924+00:00",
+          "2026-11-12 12:13:16.677027+00:00",
+          "2026-10-09 19:08:04.479715+00:00"
+        ]
+      },
+      "issues": [
+        "The column 'updated_at' contains random values that are not in the expected date or datetime format. These values should be identified and corrected or removed if they are not valid dates or times."
+      ],
+      "log": [],
+      "mapping": {}
+    }
+  },
+  "rows_after": 409
+}

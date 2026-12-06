@@ -1,0 +1,362 @@
+{
+  "table": "customers",
+  "rows_before": 335,
+  "columns": {
+    "id": {
+      "profile": {
+        "column": "id",
+        "rows": 335,
+        "missing_pct": 0.0,
+        "unique": 335,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "random_values": [
+          "170",
+          "82",
+          "16",
+          "217",
+          "198",
+          "268",
+          "172",
+          "64",
+          "78",
+          "297",
+          "107",
+          "56",
+          "38",
+          "53",
+          "68"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "name": {
+      "profile": {
+        "column": "name",
+        "rows": 335,
+        "missing_pct": 3.28,
+        "unique": 45,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "علي صلاح",
+          "يوسف سامي",
+          "شروق وليد",
+          "ملك رامي",
+          "فاطمة شريف",
+          "رنا طارق",
+          "وليد حسين",
+          "ياسمين عامر",
+          "ندى سمير",
+          "ندى شريف",
+          "سلمى حسن",
+          "بسمة يحيى",
+          "كريم جمال",
+          "فرح عادل",
+          "أمل محمد"
+        ],
+        "random_values": [
+          "شهد محمود",
+          "عميل تجريبي",
+          "نورا علي",
+          "مريم خالد",
+          "نور ياسر",
+          "Heba Sayed",
+          "سارة محمود",
+          "اميره هاني",
+          "OMAR HASSAN",
+          "كريم جمال",
+          "ملك رامي",
+          "ساره محمود",
+          "أميره هاني",
+          "ندى شريف",
+          "ندي ابراهيم"
+        ]
+      },
+      "issues": [
+        "top_values contain non-numeric values like names and addresses"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "phone": {
+      "profile": {
+        "column": "phone",
+        "rows": 335,
+        "missing_pct": 13.13,
+        "unique": 267,
+        "numeric_pct": 5.5,
+        "top_values": [
+          "000",
+          "TEST-010-00001",
+          "TEST 010 00212",
+          "TEST 010 00002",
+          "+20-TEST-00003",
+          "010-XXX-00004",
+          "TEL:00005",
+          "TEST-010-00006",
+          "TEST 010 00007",
+          "+20-TEST-00008",
+          "010-XXX-00008",
+          "TEL:00010",
+          "TEST-010-00011",
+          "TEST 010 00012",
+          "+20-TEST-00013"
+        ],
+        "random_values": [
+          "TEST 010 00234",
+          "010-XXX-00091",
+          "TEL:00284",
+          "TEL:00010",
+          "010-XXX-00341",
+          "+20-TEST-00312",
+          "010-XXX-00122",
+          "+20-TEST-00115",
+          "+20-TEST-00267",
+          "010-XXX-00054",
+          "TEST-010-00330",
+          "TEST 010 00075",
+          "TEL:00203",
+          "010-XXX-00197",
+          "010-XXX-00278"
+        ]
+      },
+      "issues": [
+        "Missing values in the 'phone' column are present and make up 13.13% of the rows. Given the nature of phone numbers, they are often unique and not prone to missing values. However, the presence of missing values could indicate incomplete data collection or entry errors. Negative values are also not possible for phone numbers, so this rule can be applied here as well."
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "email": {
+      "profile": {
+        "column": "email",
+        "rows": 335,
+        "missing_pct": 50.15,
+        "unique": 86,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "invalid_email",
+          "email?",
+          "cust0003@example.invalid",
+          "customer_0004@example.invalid",
+          "cust0011@example.invalid",
+          "customer_0012@example.invalid",
+          "cust0019@example.invalid",
+          "customer_0020@example.invalid",
+          "cust0027@example.invalid",
+          "customer_0028@example.invalid",
+          "cust0035@example.invalid",
+          "customer_0036@example.invalid",
+          "cust0043@example.invalid",
+          "customer_0044@example.invalid",
+          "cust0051@example.invalid"
+        ],
+        "random_values": [
+          "invalid_email",
+          "customer_0044@example.invalid",
+          "customer_0207@example.invalid",
+          "customer_0159@example.invalid",
+          "cust0305@example.invalid",
+          "cust0118@example.invalid",
+          "customer_0175@example.invalid",
+          "customer_0167@example.invalid",
+          "customer_0224@example.invalid",
+          "customer_0346@example.invalid",
+          "customer_0020@example.invalid",
+          "cust0102@example.invalid",
+          "customer_0127@example.invalid",
+          "cust0247@example.invalid",
+          "cust0027@example.invalid"
+        ]
+      },
+      "issues": [
+        "Missing values are too high (50.15%) and the column contains invalid email addresses which are not numeric or dates. The column also has a high number of unique values, suggesting that the data is not consistent and may need to be cleaned or unified. Negative values are not applicable to email addresses, so no abs_value action is needed."
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "notes": {
+      "profile": {
+        "column": "notes",
+        "rows": 335,
+        "missing_pct": 30.45,
+        "unique": 7,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "مكرر محتمل",
+          "نفس العميل؟",
+          "بيانات ناقصة",
+          "اختبار جودة بيانات",
+          "تأكيد الرقم مطلوب",
+          "استلام - فرع",
+          "بدون بيانات اتصال"
+        ],
+        "random_values": [
+          "بدون بيانات اتصال",
+          "بيانات ناقصة",
+          "نفس العميل؟",
+          "اختبار جودة بيانات",
+          "مكرر محتمل",
+          "استلام - فرع",
+          "تأكيد الرقم مطلوب"
+        ]
+      },
+      "issues": [
+        "notes column has high percentage of missing values (30.45%) and contains top values like 'بيانات ناقصة', 'نفس العميل؟', 'اختبار جودة بيانات', 'مكرر محتمل', 'استلام - فرع', 'تأكيد الرقم مطلوب' which might indicate data quality issues or missing data"
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "archived": {
+      "profile": {
+        "column": "archived",
+        "rows": 335,
+        "missing_pct": 0.0,
+        "unique": 2,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "False",
+          "True"
+        ],
+        "random_values": [
+          "True",
+          "False"
+        ]
+      },
+      "issues": [
+        "The column 'archived' has a missing percentage of 0.0, which is already perfect. No action is needed for this column."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "created_at": {
+      "profile": {
+        "column": "created_at",
+        "rows": 335,
+        "missing_pct": 0.0,
+        "unique": 335,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-10-09 11:11:35.639119+00:00",
+          "2026-10-09 12:30:44.559304+00:00",
+          "2026-10-09 14:08:32.596784+00:00",
+          "2026-10-09 14:21:59.535481+00:00",
+          "2026-10-09 14:40:58.607894+00:00",
+          "2026-10-09 15:22:28.053958+00:00",
+          "2026-10-09 15:54:17.485049+00:00",
+          "2026-10-09 16:22:11.988900+00:00",
+          "2026-10-09 17:45:24.053308+00:00",
+          "2026-10-09 17:53:51.934981+00:00",
+          "2026-10-09 19:08:04.459160+00:00",
+          "2026-10-09 19:10:48.376627+00:00",
+          "2026-10-10 12:21:33.369436+00:00",
+          "2026-10-10 12:58:12.058319+00:00",
+          "2026-10-10 14:39:27.627465+00:00"
+        ],
+        "random_values": [
+          "2026-10-28 10:51:04.539623+00:00",
+          "2026-10-16 16:36:11.556141+00:00",
+          "2026-10-10 17:28:51.577234+00:00",
+          "2026-11-02 18:38:31.629657+00:00",
+          "2026-10-30 17:58:51.663052+00:00",
+          "2026-11-08 19:06:03.949179+00:00",
+          "2026-10-28 11:02:31.610765+00:00",
+          "2026-10-14 16:09:24.105193+00:00",
+          "2026-10-15 17:18:07.227392+00:00",
+          "2026-11-13 15:02:11.084940+00:00",
+          "2026-10-19 11:23:20.176618+00:00",
+          "2026-10-14 13:50:52.135764+00:00",
+          "2026-10-12 16:30:38.593011+00:00",
+          "2026-10-14 13:04:52.490580+00:00",
+          "2026-10-14 18:56:57.830691+00:00"
+        ]
+      },
+      "issues": [
+        "The column 'created_at' contains random values that are not part of the regular sequence of dates. These values are not valid dates and should be identified and possibly removed or corrected if possible."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "updated_at": {
+      "profile": {
+        "column": "updated_at",
+        "rows": 335,
+        "missing_pct": 0.0,
+        "unique": 335,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-10-07 11:11:35.639119+00:00",
+          "2026-10-09 12:30:44.559311+00:00",
+          "2026-10-09 14:17:18.013186+00:00",
+          "2026-10-09 14:21:59.535486+00:00",
+          "2026-10-09 14:40:58.607901+00:00",
+          "2026-10-09 15:22:28.053963+00:00",
+          "2026-10-09 15:54:17.485054+00:00",
+          "2026-10-09 16:22:11.988904+00:00",
+          "2026-10-09 17:45:24.053314+00:00",
+          "2026-10-09 17:53:51.934989+00:00",
+          "2026-10-09 19:08:04.459166+00:00",
+          "2026-10-09 19:10:48.376634+00:00",
+          "2026-10-10 12:21:33.369443+00:00",
+          "2026-10-08 12:58:12.058319+00:00",
+          "2026-10-10 14:39:27.627471+00:00"
+        ],
+        "random_values": [
+          "2026-10-28 10:51:04.539630+00:00",
+          "2026-10-14 16:36:11.556141+00:00",
+          "2026-10-10 17:28:51.577238+00:00",
+          "2026-10-31 18:38:31.629657+00:00",
+          "2026-10-30 17:58:51.663057+00:00",
+          "2026-11-08 19:06:03.949184+00:00",
+          "2026-10-28 11:02:31.610769+00:00",
+          "2026-10-14 16:09:24.105200+00:00",
+          "2026-10-15 17:18:07.227398+00:00",
+          "2026-11-13 15:02:11.084944+00:00",
+          "2026-10-19 11:23:20.176621+00:00",
+          "2026-10-14 13:50:52.135769+00:00",
+          "2026-10-12 16:30:38.593016+00:00",
+          "2026-10-12 13:04:52.490580+00:00",
+          "2026-10-14 18:56:57.830695+00:00"
+        ]
+      },
+      "issues": [
+        "The column 'updated_at' contains random values that are not in the expected date or time format. These values should be identified and possibly removed or corrected to ensure the column is in a consistent date or time format."
+      ],
+      "log": [],
+      "mapping": {}
+    }
+  },
+  "rows_after": 335
+}

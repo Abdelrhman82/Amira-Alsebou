@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة أميرةالسبوع | تحليل المبيعات </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <!-- <div class="logo">أ</div> -->
+          <div>
+            <h1> أميرةالسبوع</h1>
+            <p>تحليل تشغيلي للمبيعات</p>
+          </div>
+        </div>
+        <nav id="nav">
+          <a href="#overview" data-page="overview" class="active">نظرة عامة</a>
+          <a href="#insights" data-page="insights">رؤى متقدمة</a>
+          <a href="#customers" data-page="customers">العملاء</a>
+          <a href="#products" data-page="products">المنتجات</a>
+          <a href="#invoices" data-page="invoices">الفواتير</a>
+          <a href="#payments" data-page="payments">المدفوعات</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <header class="topbar">
+          <div>
+            <h2 id="pageTitle">نظرة عامة</h2>
+            <p id="pageSubtitle">ملخص الإيرادات والتحصيل وحالة الفواتير</p>
+          </div>
+          <div class="filters">
+            <label>
+              من
+              <input type="date" id="startDate" />
+            </label>
+            <label>
+              إلى
+              <input type="date" id="endDate" />
+            </label>
+            <button id="applyBtn" type="button">تطبيق</button>
+            <button id="resetBtn" type="button" class="ghost">كل الفترة</button>
+          </div>
+        </header>
+
+        <main>
+          <section class="page active" id="page-overview">
+            <section class="kpis" id="kpis"></section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head">
+                  <h2>المبيعات اليومية</h2>
+                  <span class="hint">الإيرادات مقابل التحصيل</span>
+                </div>
+                <div class="chart-wrap tall"><canvas id="trendChart"></canvas></div>
+              </article>
+              <article class="card">
+                <div class="card-head">
+                  <h2>طرق الدفع</h2>
+                  <span class="hint">توزيع المبالغ المحصّلة</span>
+                </div>
+                <div class="chart-wrap"><canvas id="methodChart"></canvas></div>
+                <ul class="legend" id="methodLegend"></ul>
+              </article>
+            </section>
+            <section class="grid three">
+              <article class="card">
+                <div class="card-head"><h2>حالة السداد</h2></div>
+                <div class="chart-wrap"><canvas id="payStatusChart"></canvas></div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>حالة الفواتير</h2></div>
+                <div class="chart-wrap"><canvas id="invStatusChart"></canvas></div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>أداء المناديب</h2></div>
+                <div class="chart-wrap"><canvas id="personChart"></canvas></div>
+              </article>
+            </section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head"><h2>أعلى المنتجات مبيعاً</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>المنتج</th><th>الكمية</th><th>الإيراد</th></tr>
+                    </thead>
+                    <tbody id="productsBody"></tbody>
+                  </table>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>أكبر العملاء</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>العميل</th><th>فواتير</th><th>الإيراد</th><th>المتبقي</th></tr>
+                    </thead>
+                    <tbody id="customersBody"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head"><h2>أحدث الفواتير</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>رقم</th><th>العميل</th><th>التاريخ</th><th>الحالة</th><th>الإجمالي</th></tr>
+                    </thead>
+                    <tbody id="invoicesBody"></tbody>
+                  </table>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head">
+                  <h2>مستحقات معلّقة</h2>
+                  <span class="hint">أعلى المبالغ غير المسددة</span>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>العميل</th><th>الفاتورة</th><th>المدفوع</th><th>المتبقي</th></tr>
+                    </thead>
+                    <tbody id="outstandingBody"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+          </section>
+
+          <section class="page" id="page-insights">
+            <section class="kpis" id="insightKpis"></section>
+            <section class="alerts" id="alerts"></section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head"><h2>المبيعات حسب يوم الأسبوع</h2></div>
+                <div class="chart-wrap tall"><canvas id="weekdayChart"></canvas></div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>توزيع حجم الفاتورة</h2></div>
+                <div class="chart-wrap tall"><canvas id="sizeChart"></canvas></div>
+              </article>
+            </section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head"><h2>أسباب الخصم</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>السبب</th><th>العدد</th><th>القيمة</th></tr></thead>
+                    <tbody id="discountBody"></tbody>
+                  </table>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>أسباب الإلغاء</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>السبب</th><th>العدد</th><th>قيمة الفاتورة</th></tr></thead>
+                    <tbody id="cancelBody"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+          </section>
+
+          <section class="page" id="page-customers">
+            <section class="kpis" id="customerKpis"></section>
+            <article class="card">
+              <div class="card-head">
+                <h2>سجل العملاء</h2>
+                <input id="customerSearch" class="search" placeholder="بحث بالاسم أو الهاتف أو الملاحظة" />
+              </div>
+              <div class="table-wrap tall-table">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>العميل</th>
+                      <th>الهاتف</th>
+                      <th>فواتير</th>
+                      <th>الإيراد</th>
+                      <th>المتبقي</th>
+                      <th>آخر طلب</th>
+                      <th>ملاحظة</th>
+                    </tr>
+                  </thead>
+                  <tbody id="customerRows"></tbody>
+                </table>
+              </div>
+            </article>
+          </section>
+
+          <section class="page" id="page-products">
+            <section class="kpis" id="productKpis"></section>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head">
+                  <h2>أداء الأصناف المباعة</h2>
+                  <input id="productSearch" class="search" placeholder="بحث باسم المنتج" />
+                </div>
+                <div class="table-wrap tall-table">
+                  <table>
+                    <thead>
+                      <tr><th>المنتج</th><th>الكمية</th><th>الإيراد</th><th>هامش تقديري</th></tr>
+                    </thead>
+                    <tbody id="productRows"></tbody>
+                  </table>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>أصناف بهامش سالب</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>المنتج</th><th>الهامش</th><th>الإيراد</th></tr></thead>
+                    <tbody id="lowMarginBody"></tbody>
+                  </table>
+                </div>
+                <div class="card-head" style="margin-top: 16px"><h2>عينة من الكتالوج</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead><tr><th>SKU</th><th>الاسم</th><th>البيع</th><th>التكلفة</th></tr></thead>
+                    <tbody id="catalogBody"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+          </section>
+
+          <section class="page" id="page-invoices">
+            <article class="card">
+              <div class="card-head wrap">
+                <h2>كل الفواتير</h2>
+                <div class="inline-filters">
+                  <input id="invoiceSearch" class="search" placeholder="بحث برقم الفاتورة أو العميل" />
+                  <select id="payFilter">
+                    <option value="">كل حالات السداد</option>
+                    <option value="PAID">مدفوعة</option>
+                    <option value="PARTIAL">جزئية</option>
+                    <option value="UNPAID">غير مدفوعة</option>
+                  </select>
+                  <select id="statusFilter">
+                    <option value="">كل الحالات</option>
+                    <option value="NEW">جديدة</option>
+                    <option value="DELIVERED">تم التسليم</option>
+                    <option value="CANCELLED">ملغاة</option>
+                  </select>
+                </div>
+              </div>
+              <div class="table-wrap tall-table">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>رقم</th>
+                      <th>العميل</th>
+                      <th>التاريخ</th>
+                      <th>المندوب</th>
+                      <th>السداد</th>
+                      <th>الإجمالي</th>
+                      <th>المتبقي</th>
+                    </tr>
+                  </thead>
+                  <tbody id="invoiceRows"></tbody>
+                </table>
+              </div>
+            </article>
+          </section>
+
+          <section class="page" id="page-payments">
+            <article class="card">
+              <div class="card-head">
+                <h2>التحصيل اليومي</h2>
+                <div class="inline-filters">
+                  <input id="paymentSearch" class="search" placeholder="بحث بالإيصال أو العميل" />
+                  <select id="methodFilter">
+                    <option value="">كل الطرق</option>
+                    <option value="cash">كاش</option>
+                    <option value="instapay">إنستاباي</option>
+                    <option value="wallet">محفظة</option>
+                  </select>
+                </div>
+              </div>
+              <div class="chart-wrap tall"><canvas id="payTrendChart"></canvas></div>
+            </article>
+            <section class="grid two">
+              <article class="card">
+                <div class="card-head"><h2>أكبر الإيصالات</h2></div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>الإيصال</th><th>العميل</th><th>الطريقة</th><th>المبلغ</th></tr>
+                    </thead>
+                    <tbody id="largestPayBody"></tbody>
+                  </table>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h2>آخر المدفوعات</h2></div>
+                <div class="table-wrap tall-table">
+                  <table>
+                    <thead>
+                      <tr><th>الإيصال</th><th>الفاتورة</th><th>العميل</th><th>الطريقة</th><th>المبلغ</th><th>التاريخ</th></tr>
+                    </thead>
+                    <tbody id="paymentRows"></tbody>
+                  </table>
+                </div>
+              </article>
+            </section>
+          </section>
+        </main>
+        <footer>بيانات أميرة المحلية · المبالغ بالجنيه المصري</footer>
+      </div>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

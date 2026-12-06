@@ -1,0 +1,746 @@
+{
+  "table": "invoice_items",
+  "rows_before": 1213,
+  "columns": {
+    "id": {
+      "profile": {
+        "column": "id",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 1213,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "5",
+          "24",
+          "25",
+          "27",
+          "28",
+          "29",
+          "21",
+          "22",
+          "49",
+          "2",
+          "19",
+          "3",
+          "33",
+          "34",
+          "35"
+        ],
+        "random_values": [
+          "963",
+          "903",
+          "74",
+          "594",
+          "589",
+          "1065",
+          "680",
+          "892",
+          "1155",
+          "1125",
+          "673",
+          "1060",
+          "186",
+          "29",
+          "317"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "invoice_id": {
+      "profile": {
+        "column": "invoice_id",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 409,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "265",
+          "320",
+          "420",
+          "234",
+          "269",
+          "348",
+          "315",
+          "24",
+          "111",
+          "165",
+          "166",
+          "168",
+          "226",
+          "264",
+          "409"
+        ],
+        "random_values": [
+          "244",
+          "315",
+          "312",
+          "357",
+          "107",
+          "399",
+          "242",
+          "314",
+          "63",
+          "232",
+          "358",
+          "133",
+          "62",
+          "336",
+          "19"
+        ]
+      },
+      "issues": [],
+      "log": [],
+      "mapping": {}
+    },
+    "product_id": {
+      "profile": {
+        "column": "product_id",
+        "rows": 1213,
+        "missing_pct": 26.71,
+        "unique": 461,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "39.0",
+          "36.0",
+          "22.0",
+          "21.0",
+          "38.0",
+          "60.0",
+          "2.0",
+          "6.0",
+          "227.0",
+          "1.0",
+          "53.0",
+          "40.0",
+          "16.0",
+          "5.0",
+          "261.0"
+        ],
+        "random_values": [
+          "314.0",
+          "370.0",
+          "71.0",
+          "172.0",
+          "290.0",
+          "48.0",
+          "317.0",
+          "93.0",
+          "292.0",
+          "228.0",
+          "63.0",
+          "134.0",
+          "437.0",
+          "401.0",
+          "84.0"
+        ]
+      },
+      "issues": [
+        "Missing values in product_id column are 26.71% which is too high and should be handled to avoid bias in analysis or machine learning models."
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "inventory_location_id": {
+      "profile": {
+        "column": "inventory_location_id",
+        "rows": 1213,
+        "missing_pct": 100.0,
+        "unique": 0,
+        "numeric_pct": 0.0,
+        "top_values": [],
+        "random_values": []
+      },
+      "issues": [
+        "empty column"
+      ]
+    },
+    "product_name": {
+      "profile": {
+        "column": "product_name",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 779,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "حمص",
+          "ملون",
+          "غربال",
+          "هون",
+          "ستارة",
+          "شمع",
+          "عرض الشخلعه",
+          "سوداني",
+          "عرض ال 30",
+          "كيس توزيع",
+          "توزيعات اطفال",
+          "ملبس",
+          "لعب اطفال",
+          "لعب بلاستيك",
+          "بلونات"
+        ],
+        "random_values": [
+          "شنطه بوكس لبني +سكريه بشمع الكونكريت الجديده +سرة حمص +شوكليت سبيكه + الاسم بالانجليزي",
+          "بيعه شنط باللون",
+          "عرض ال25شنطه بكار لبني +دبدوب لبني بالحشو +شوكليت لبني فيولا",
+          "سبت قبه دهبي جواه مبخرة كونكريت +سره حمص بطل كسر الماظ عليه ورده دهبي +شيكولاته فيولا",
+          "بوكس شوكليت كرتون بالديزاين علي الشوكليت والبوكس",
+          "شنطه فاكيوم مربع 2 حبل فضي +مصحف فضي +سرة حمص بتل الكسر الماظ ابيض +شوكليت جاردن +الاسامي اكليريك",
+          "مقاس 50 سم",
+          "شنطه فيونكه ابيض +مبخرة +الاسم +الحشو +شيكولاته جاردن",
+          "شنطه فاكيوم 2 حبل فضي عليه ستان لبني +سكريه بالشمع دبدوب صغير بيج +سرة حمص بتل كسر الماظ +شوكليت فيولا لبني",
+          "شنطه اسكوتش لبني +اشكال كونكريت ماعدا المبخرة",
+          "شنطه بالون روز طباعه بالاسم",
+          "كيلو حمص",
+          "شنطه اسكوتش ابيض صغير +عروسه كونكريت +سره حمص +شوكليت فيولا مربع دهبي +سبحه ابيض لولي داليه كوين باسم البيبي",
+          "50 شنطة اسكوتش ابيض + 50شنطة بوكس 2 حبل ابيض اشكال كونكريت",
+          "قرطاس بالحشو لبني"
+        ]
+      },
+      "issues": [
+        "The column 'product_name' contains a mix of valid product names and invalid entries like 'شنطه بوكس لبني +سكريه بشمع الكونكريت الجديده +سرة حمص +شوكليت سبيكه + الاسم بالانجليزي'. These entries are not valid product names and should be cleaned or removed."
+      ],
+      "log": [
+        {
+          "action": "unify_names",
+          "applied": true
+        }
+      ],
+      "mapping": {
+        "اكياس توزيع": "كيس توزيع",
+        "كياس توزيع": "كيس توزيع",
+        "شمع اطفال": "شمع",
+        "بالونات": "بلونات",
+        "غربال + هون": "غربال +هون",
+        "بلونات هيليم": "بلون هيليم",
+        "توزيعات اطفال بالحشو": "توزيعات اطفال",
+        "نص حمص": "حمص",
+        "كيس ارنوب": "ارنوب",
+        "كيلو شيكولاته": "شيكولاته",
+        "توزيعات اطفال لبني مشكل": "توزيعات اطفال",
+        "مجموعه هليم": "مجموعه هيليم",
+        "غربال وهون": "غربال",
+        "ملبس كبير سوداني": "ملبس كبير",
+        "ملبس لوز": "ملبس",
+        "نص ملون": "ملون",
+        "غربال ابيض": "غربال",
+        "لعب اطفال بالحشو": "لعب اطفال",
+        "مكرميه كبيرة": "مكرميه",
+        "شنطه كارتون": "شنط",
+        "شنطه يد مربع بالاسم روز": "شنطه يد مربع روز",
+        "عرض ال شخلعه بالحشو": "عرض الشخلعه بالحشو",
+        "كارت بالسبحه بالدلايه تاج": "كارت بالسبحه",
+        "عرض ال 25 اشكال لعب بلاستيك روز": "عرض ال 25 اشكال لعب بلاستيك",
+        "اورجانزا روز": "اورجنزا",
+        "كيس توزيع لبني": "كيس توزيع",
+        "كارت بالسبحه بالداليه": "كارت بالسبحه",
+        "عرض الشخلعه روز": "عرض الشخلعه",
+        "كيس بالونات ابيض": "كياس بالون",
+        "اكياس اورجنزا": "اورجنزا",
+        "كونكريت تشكيله": "اشكال كونكريت",
+        "كيس شمع": "شمع",
+        "توزيعات اطفال لبني بالحشو": "توزيعات اطفال",
+        "بلون هليم": "بلون هيليم",
+        "كارت ب سبحه وشيكولاته فيولا دهبي": "كارت بالسبحه وشيكولاته فيولا دهبي",
+        "مصحف": "مصاحف",
+        "قرطاس بالحشو لبني": "قرطاس بالحشو",
+        "عرض الشخلعة بالحشو + لبني مشكل": "عرض الشخلعه بالحشو",
+        "عرض ال 100لعبه": "عرض ال 100 لعبه بلاستيك الاشكال ال هيا مختراها",
+        "لعب اطفال بالحشو لاف بوكس ودبدوب حشو كامل": "لاف بوكس بالحشو",
+        "عرض اللعب البلاستيك": "عرض لعب بلاستيك",
+        "شنطه يد مربع روز + تشكيله كونكريت +10 حصن مسلم روز": "شنطه يد مربع روز",
+        "شنطه طباعه باللون كبيرة": "شنطه طباعه صغيرة",
+        "بلون باندا": "بالون باندا",
+        "كريستال": "ايه كريستال",
+        "بلون بندا": "بلون",
+        "بوكس شيكولاته فيولا روز ساده": "بوكس شيكولاته",
+        "بلالين عاديه": "بلالين",
+        "فازة كونكريت": "كونكريت",
+        "ملبس سوداني": "سوداني",
+        "نص شيكولاته": "شيكولاته",
+        "بلون واحد هيليم": "بلون هيليم",
+        "خمس بلون هيليم": "خمس بلون هليم",
+        "عرض الالعاب": "عرض اللعب",
+        "نص كيلو ملبس كبير": "ملبس كبير",
+        "مبخرة كونكريت": "كونكريت",
+        "لعبه وسط": "لعبه",
+        "80 شنطة اسكوتش لبني اشكال كونكريت + سرة حمص شوكليت فيولا لبني مربع 2400 بلونات ب50 جنية": "شنطه اسكوتش لبني +اشكال كونكريت +سرة حمص +شوكليت فيولا لبني",
+        "شنطه اسكوتش لبني +سرة حمص +شوكليت فيولا لبني مربع +اشكال كونكريت +الاسم ع الشنطه": "شنطه اسكوتش لبني +اشكال كونكريت +سرة حمص +شوكليت فيولا مربع لبني",
+        "3 كيس توزيع": "كيس توزيع",
+        "فراشه زينه": "فراشه",
+        "اسم خشب يونس": "اسم خشب",
+        "كاب بالاستيكر سندريلا": "كاب بالاستيكر",
+        "كياس ارنوب": "ارنوب",
+        "دبدوب بالحشو لبني": "دبدوب لبني",
+        "سلوفان": "سولفان",
+        "اكياس اورجنز لبني": "كياس اورجنز لبني",
+        "صنيه": "صنيه فضي",
+        "العاب مستورده": "لعبه مستورده",
+        "شمع دبدوب كبير": "دبدوب شمع كبير فيونكه بيج",
+        "عرض ال 750 بالحشو": "عرض ال 750",
+        "شنطه توزيع كبير وش شباك": "شنطه توزيع كبيرة وش شباك",
+        "مبخرة كونكريت بالطبق عليه اسم فينيل": "مبخرة كونكريت بالطبق",
+        "غربال هديه": "غربال",
+        "مبخرة كونكريت بالطبق عليه فينيل": "مبخرة كونكريت بالطبق",
+        "منفاخ يدوي": "منفاخ",
+        "لعب اطفال بالحشو بزازة": "بزازة بالحشو",
+        "2 دسته لعب": "دسته لعب",
+        "اكياس قرطاس": "قرطاس",
+        "بلونات حروف": "بلونات"
+      }
+    },
+    "manual_product": {
+      "profile": {
+        "column": "manual_product",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 2,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "True",
+          "False"
+        ],
+        "random_values": [
+          "False",
+          "True"
+        ]
+      },
+      "issues": [
+        "manual_product contains boolean values but no numeric or datetime values are present. No action is needed for to_numeric, to_datetime, or abs_value. unify_names is not applicable as it deals with text values and not boolean. fill_median and fill_mode are not applicable as there are no missing values and the column is already in a simple boolean format."
+      ],
+      "log": [],
+      "mapping": {}
+    },
+    "quantity": {
+      "profile": {
+        "column": "quantity",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 57,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "1.0",
+          "50.0",
+          "2.0",
+          "25.0",
+          "10.0",
+          "20.0",
+          "30.0",
+          "100.0",
+          "3.0",
+          "40.0",
+          "15.0",
+          "60.0",
+          "35.0",
+          "5.0",
+          "150.0"
+        ],
+        "random_values": [
+          "55.0",
+          "110.0",
+          "38.0",
+          "80.0",
+          "3.0",
+          "20.0",
+          "7.0",
+          "17.0",
+          "350.0",
+          "24.0",
+          "100.0",
+          "50.0",
+          "12.0",
+          "65.0",
+          "18.0"
+        ]
+      },
+      "issues": [
+        "The column 'quantity' has a high number of unique values (57) which is unusual for a numeric column. This could indicate that the column might contain outliers or a wide range of values that are not typical for quantities. Additionally, the presence of very large values (e.g., 100.0, 150.0, 350.0) could be an issue if they are not expected in a quantity context."
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "unit_sale_price": {
+      "profile": {
+        "column": "unit_sale_price",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 122,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "30.0",
+          "65.0",
+          "10.0",
+          "150.0",
+          "100.0",
+          "35.0",
+          "25.0",
+          "50.0",
+          "18.0",
+          "20.0",
+          "15.0",
+          "45.0",
+          "140.0",
+          "3.0",
+          "250.0"
+        ],
+        "random_values": [
+          "68.0",
+          "325.0",
+          "55.0",
+          "215.0",
+          "18.0",
+          "0.0",
+          "100.0",
+          "33.0",
+          "700.0",
+          "23.0",
+          "6.0",
+          "110.0",
+          "2.0",
+          "225.0",
+          "60.0"
+        ]
+      },
+      "issues": [
+        "Missing values are present in the 'unit_sale_price' column"
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "unit_cost_price": {
+      "profile": {
+        "column": "unit_cost_price",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 91,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "0.0",
+          "20.0",
+          "35.0",
+          "6.5",
+          "15.0",
+          "65.0",
+          "125.0",
+          "55.0",
+          "220.0",
+          "10.0",
+          "700.0",
+          "1.0",
+          "40.0",
+          "45.0",
+          "100.0"
+        ],
+        "random_values": [
+          "20.0",
+          "1200.0",
+          "175.0",
+          "6.0",
+          "128.0",
+          "8.0",
+          "14.0",
+          "25.0",
+          "150.0",
+          "225.0",
+          "6.5",
+          "45.0",
+          "1.5",
+          "24.0",
+          "10.0"
+        ]
+      },
+      "issues": [
+        "Missing values are present in the 'unit_cost_price' column."
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "line_total": {
+      "profile": {
+        "column": "line_total",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 203,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "150.0",
+          "65.0",
+          "100.0",
+          "750.0",
+          "300.0",
+          "50.0",
+          "250.0",
+          "1500.0",
+          "600.0",
+          "350.0",
+          "900.0",
+          "500.0",
+          "450.0",
+          "130.0",
+          "200.0"
+        ],
+        "random_values": [
+          "5000.0",
+          "270.0",
+          "175.0",
+          "990.0",
+          "25.0",
+          "3750.0",
+          "1125.0",
+          "1750.0",
+          "550.0",
+          "5400.0",
+          "286.0",
+          "4800.0",
+          "4550.0",
+          "2255.0",
+          "145.0"
+        ]
+      },
+      "issues": [
+        "The column 'line_total' has a high number of unique values (203) which is unusual for a numeric column. This could indicate that the values are not properly numeric or there might be a significant amount of outliers or errors in the data."
+      ],
+      "log": [
+        {
+          "action": "to_numeric",
+          "applied": true
+        }
+      ],
+      "mapping": {}
+    },
+    "price_override_reason": {
+      "profile": {
+        "column": "price_override_reason",
+        "rows": 1213,
+        "missing_pct": 99.18,
+        "unique": 5,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "تعديل بعلم نور",
+          "السعر القديم صحيح وقت البيع",
+          "بعلم حسام",
+          "سعر تاريخي محفوظ من الفاتورة قبل التعديل",
+          "هون"
+        ],
+        "random_values": [
+          "بعلم حسام",
+          "السعر القديم صحيح وقت البيع",
+          "تعديل بعلم نور",
+          "سعر تاريخي محفوظ من الفاتورة قبل التعديل",
+          "هون"
+        ]
+      },
+      "issues": [
+        "price_override_reason column has 99.18% of missing values and contains text values, which should be filled with a median value to handle the missingness and unify the text values if needed."
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_review_status": {
+      "profile": {
+        "column": "price_review_status",
+        "rows": 1213,
+        "missing_pct": 0.0,
+        "unique": 3,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "ok",
+          "pending",
+          "reviewed"
+        ],
+        "random_values": [
+          "reviewed",
+          "pending",
+          "ok"
+        ]
+      },
+      "issues": [
+        "missing values in price_review_status column need to be filled"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_review_note": {
+      "profile": {
+        "column": "price_review_note",
+        "rows": 1213,
+        "missing_pct": 99.84,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "السعر القديم صحيح وقت البيع"
+        ],
+        "random_values": [
+          "السعر القديم صحيح وقت البيع"
+        ]
+      },
+      "issues": [
+        "missing values in price_review_note column"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_review_action": {
+      "profile": {
+        "column": "price_review_action",
+        "rows": 1213,
+        "missing_pct": 99.84,
+        "unique": 1,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "keep_original"
+        ],
+        "random_values": [
+          "keep_original"
+        ]
+      },
+      "issues": [
+        "missing values in price_review_action"
+      ],
+      "log": [
+        {
+          "action": "fill_mode",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_review_original_price": {
+      "profile": {
+        "column": "price_review_original_price",
+        "rows": 1213,
+        "missing_pct": 88.21,
+        "unique": 45,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "50.0",
+          "150.0",
+          "250.0",
+          "750.0",
+          "85.0",
+          "100.0",
+          "400.0",
+          "450.0",
+          "65.0",
+          "20.0",
+          "350.0",
+          "600.0",
+          "25.0",
+          "10.0",
+          "650.0"
+        ],
+        "random_values": [
+          "35.0",
+          "280.0",
+          "450.0",
+          "60.0",
+          "120.0",
+          "500.0",
+          "1000.0",
+          "70.0",
+          "57.0",
+          "350.0",
+          "65.0",
+          "750.0",
+          "130.0",
+          "85.0",
+          "7.0"
+        ]
+      },
+      "issues": [
+        "Missing values in the price_review_original_price column need to be filled with a suitable value to avoid skewing the data analysis. The to_median action can be used for this purpose."
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_reviewed_by_id": {
+      "profile": {
+        "column": "price_reviewed_by_id",
+        "rows": 1213,
+        "missing_pct": 99.84,
+        "unique": 1,
+        "numeric_pct": 100.0,
+        "top_values": [
+          "1.0"
+        ],
+        "random_values": [
+          "1.0"
+        ]
+      },
+      "issues": [
+        "Missing values in the 'price_reviewed_by_id' column make it impossible to determine the actual price values. The column has 99.84% of missing values and only contains the value '1.0' which is likely a placeholder or error. This column should be filled with a median value to provide a meaningful value for the remaining 0.16% of rows."
+      ],
+      "log": [
+        {
+          "action": "fill_median",
+          "applied": false
+        }
+      ],
+      "mapping": {}
+    },
+    "price_reviewed_at": {
+      "profile": {
+        "column": "price_reviewed_at",
+        "rows": 1213,
+        "missing_pct": 99.84,
+        "unique": 2,
+        "numeric_pct": 0.0,
+        "top_values": [
+          "2026-10-16 09:19:03.512287+00:00",
+          "2026-10-16 09:19:27.686573+00:00"
+        ],
+        "random_values": [
+          "2026-10-16 09:19:27.686573+00:00",
+          "2026-10-16 09:19:03.512287+00:00"
+        ]
+      },
+      "issues": [
+        "price_reviewed_at column has 99.84% of missing values and no numeric values present, indicating it might be a string or date/time column with no numerical data. Given the presence of date/time values, it could be a datetime column with missing values."
+      ],
+      "log": [],
+      "mapping": {}
+    }
+  },
+  "rows_after": 1213
+}
